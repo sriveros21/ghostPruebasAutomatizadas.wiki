@@ -22,12 +22,13 @@ Las herramientas utilizadas para la ejecución de las pruebas fueron Kraken y Pl
 
 ## Pros
 
-*
-*
-*
+* La elaboracion de los escenarios en lenguaje natural y los step por defecto facilitan la construción del test
+* Elaboracion de escenarios usando el patron GivenWhenThen
+* Al realizar los escenarios en lenguaje natural permite la elaboración de los mismos entre las areas interesadas
+* Curva de aprendizaje corta
 
 ## Contras
 
-*
-*
-*
+* Los tests están ligados a la interfaz gráfica, los cambios en la misma puede dejar las pruebas obsoletas y hacer que fallen por no encontrar las rutas definidas
+* La documentación de la herramienta es poca por lo cual definir métodos más robustos no es tan sencillo
+* La instalación y puesta en marcha requiere de herramientas pesadas como el JDK de java y Android Studio
