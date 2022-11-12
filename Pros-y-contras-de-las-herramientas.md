@@ -14,9 +14,11 @@ Las herramientas utilizadas para la ejecución de las pruebas fueron Kraken y Pl
 
 ## Contras
 
-*
-*
-*
+* Playwright no es compatible con Microsoft Edge o IE11.
+* La API de Playwright aún no está disponible en Java o Ruby.
+* Playwright utiliza navegadores de escritorio en lugar de dispositivos reales para emular dispositivos móviles.
+* Playwright es una herramienta nueva y en evolución aunque tiene un gran potencial aun hay otras herramientas mas famosas lo que hace que no haya mucha informacion en la web.
+
 
 # Pros y contras de Kraken 
 
