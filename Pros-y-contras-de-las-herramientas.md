@@ -26,9 +26,11 @@ Las herramientas utilizadas para la ejecución de las pruebas fueron Kraken y Pl
 * Elaboracion de escenarios usando el patron GivenWhenThen
 * Al realizar los escenarios en lenguaje natural permite la elaboración de los mismos entre las areas interesadas
 * Curva de aprendizaje corta
+* La aplicación toma capturas de pantalla conforme va realizando las pruebas lo que permite una identificación de los test que pudieran haber fallado
 
 ## Contras
 
 * Los tests están ligados a la interfaz gráfica, los cambios en la misma puede dejar las pruebas obsoletas y hacer que fallen por no encontrar las rutas definidas
 * La documentación de la herramienta es poca por lo cual definir métodos más robustos no es tan sencillo
 * La instalación y puesta en marcha requiere de herramientas pesadas como el JDK de java y Android Studio
+* Los resultados de las pruebas se crean en la carpeta de results con identificador único con el cual no es posible identificar la fecha y/o la hora en la que se ejecutaron las pruebas
