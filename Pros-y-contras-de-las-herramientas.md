@@ -38,8 +38,8 @@ Las herramientas utilizadas para la ejecución de las pruebas fueron Kraken y Pl
 ## Contras
 
 * La formulación de los tests se realiza teniendo como referencia elementos de la interfaz gráfica. En proyectos donde se realicen modificaciones continuas a la interfaz gráfica se pueden tener fallas en la ejecución de las pruebas al no encontrar las rutas definidas en caso de que no exista una actualización de las mismas que sea responda a las modificaciones realizadas a la interfaz gráfica.
+* La documentación disponible de la herramienta es limitada lo que dificulta el proceso de definición de escenarios y métodos mas estructurados y complejos. Igualmente, la comunidad que usa la herramienta es reducida por lo que no se puede acceder facilmente a foros, canales u otros recursos de intercambios de información que permitan solucionar rápidamente problemas presentados durante el uso de la herramienta o resolver preguntas referentes a la formulación de ciertos escenarios.
 
-* Los tests están ligados a la interfaz gráfica, los cambios en la misma puede dejar las pruebas obsoletas y hacer que fallen por no encontrar las rutas definidas
-* La documentación de la herramienta es poca por lo cual definir métodos más robustos no es tan sencillo
+
 * La instalación y puesta en marcha requiere de herramientas pesadas como el JDK de java y Android Studio
 * Los resultados de las pruebas se crean en la carpeta de results con identificador único con el cual no es posible identificar la fecha y/o la hora en la que se ejecutaron las pruebas
