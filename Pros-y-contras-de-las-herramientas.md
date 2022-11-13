@@ -29,6 +29,11 @@ Las herramientas utilizadas para la ejecución de las pruebas fueron Kraken y Pl
 * Al realizar los escenarios en lenguaje natural permite la elaboración de los mismos entre las areas interesadas
 * Curva de aprendizaje corta
 * La aplicación toma capturas de pantalla conforme va realizando las pruebas lo que permite una identificación de los test que pudieran haber fallado
+* La sintaxis empleada para la redacción de los features permite asignar cada escenario a un usuario particular y especificar el tipo de dispositivo usado por cada usuario (mobile/web). Esto agrega valor a la formulación de las pruebas ya que permite tener en cuenta los diferentes eventos que pueden ocurrir entre dispositivos y plataformas.
+* El reporte generado en la información de los resultados de la herramienta simplifica la interpretación de esta información al realizar una clasificación de los resultados de acuerdo al dispositivo al cual corresponden y realizando una distinción por feature y escenario. En dicho reporte se incluye una representación de los resultados de las pruebas que permite que a primera vista se reconozcan las ejecuciones exitosas y fallidas.  
+* Cuenta con un protocolo que permite coordinar la comunicación de dos o más dispositivos corriendo en paralelo. Este protocolo es particularmente útil en la validación de escenarios que involucran la intercomunicación y colaboración entre dos o más componentes. Este es un aspecto distintivo de la herramienta ya que la disponibilidad de herramientas que incluyan interacciones multiplataforma en pruebas automatizadas es baja.
+
+
 
 ## Contras
 
