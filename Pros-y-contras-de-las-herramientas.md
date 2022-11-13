@@ -24,22 +24,17 @@ Las herramientas utilizadas para la ejecución de las pruebas fueron Kraken y Pl
 
 ## Pros
 
-* La elaboracion de los escenarios en lenguaje natural y los step por defecto facilitan la construción del test
-* Elaboracion de escenarios usando el patron GivenWhenThen
-* Al realizar los escenarios en lenguaje natural permite la elaboración de los mismos entre las areas interesadas
-* Curva de aprendizaje corta
-* La aplicación toma capturas de pantalla conforme va realizando las pruebas lo que permite una identificación de los test que pudieran haber fallado
+* Los feature files son escritos en lenguaje Gherkin. Este lenguaje formula los escenarios usando el patron GivenWhenThen. Una de las principales ventajas del uso de este lenguaje es que es suficientemente simple para ser entendido por no programadores. Además, el estilo en el que se escriben las pruebas facilita la reutilización de código en otras pruebas. 
+* El seguimiento a la ejecución de tests es realizado mediante la capturas de pantalla que son almacenadas en la carpeta de resultados de las pruebas por lo que permite una identificación de los test que pudieran haber fallado. Por otra parte, estas capturas de pantalla representan un recurso de gran utilidad para la documentación de issues como soportes que pueden ser cargados en el sistema de reporte de incidencias.
 * La sintaxis empleada para la redacción de los features permite asignar cada escenario a un usuario particular y especificar el tipo de dispositivo usado por cada usuario (mobile/web). Esto agrega valor a la formulación de las pruebas ya que permite tener en cuenta los diferentes eventos que pueden ocurrir entre dispositivos y plataformas.
 * El reporte generado en la información de los resultados de la herramienta simplifica la interpretación de esta información al realizar una clasificación de los resultados de acuerdo al dispositivo al cual corresponden y realizando una distinción por feature y escenario. En dicho reporte se incluye una representación de los resultados de las pruebas que permite que a primera vista se reconozcan las ejecuciones exitosas y fallidas.  
 * Cuenta con un protocolo que permite coordinar la comunicación de dos o más dispositivos corriendo en paralelo. Este protocolo es particularmente útil en la validación de escenarios que involucran la intercomunicación y colaboración entre dos o más componentes. Este es un aspecto distintivo de la herramienta ya que la disponibilidad de herramientas que incluyan interacciones multiplataforma en pruebas automatizadas es baja.
-
-
+* El uso de Cucumber hace que la herramienta pueda ser fácilmente usada ya que Cucumber testing es uno de los enfoques de pruebas más populares. Los test Cucumber son escritos en un lenguaje simple y natural que cualquier persona puede entender, incluso personas que no sean expertos técnicos. Lo anterior aumenta la probabilidad de que los resultados del proceso de desarrollo estén alineados con las expectativas de los stakeholders ya que ellos pueden participar en la formulación de los escenarios. 
+* Usuarios sin conocimiento previo en la herramienta pueden hacer uso de la misma requiriendo pocas horas de aprendizaje ya que su utilización no requiere conocimientos avanzados de programación.
 
 ## Contras
 
 * La formulación de los tests se realiza teniendo como referencia elementos de la interfaz gráfica. En proyectos donde se realicen modificaciones continuas a la interfaz gráfica se pueden tener fallas en la ejecución de las pruebas al no encontrar las rutas definidas en caso de que no exista una actualización de las mismas que sea responda a las modificaciones realizadas a la interfaz gráfica.
 * La documentación disponible de la herramienta es limitada lo que dificulta el proceso de definición de escenarios y métodos mas estructurados y complejos. Igualmente, la comunidad que usa la herramienta es reducida por lo que no se puede acceder facilmente a foros, canales u otros recursos de intercambios de información que permitan solucionar rápidamente problemas presentados durante el uso de la herramienta o resolver preguntas referentes a la formulación de ciertos escenarios.
-
-
-* La instalación y puesta en marcha requiere de herramientas pesadas como el JDK de java y Android Studio
-* Los resultados de las pruebas se crean en la carpeta de results con identificador único con el cual no es posible identificar la fecha y/o la hora en la que se ejecutaron las pruebas
+* La instalación y ejecución de la herramienta requiere de JDK de java y Android Studio las cuales tienen un alto consumo de recursos lo que puede ser desfavorable para ciertos usuarios con recursos del sistema limitados.
+* Los resultados de las pruebas se crean en la carpeta de results con identificador único con el cual no es posible identificar la fecha y/o la hora en la que se ejecutaron las pruebas.
