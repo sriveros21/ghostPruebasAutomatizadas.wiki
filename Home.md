@@ -1,8 +1,12 @@
 Bienvenidos! 
 
 ## Contenido entrega Semana 6
-* Video: [Video conclusiones semana 6](https://uniandes-my.sharepoint.com/:v:/g/personal/h_patarroyo_uniandes_edu_co/ESknygW2e_9Bg6ZWGS37UVwBzTZjWVgSub2VwTzWVAhLSQ?e=c4CXsb)<br>
 * Documentación: [Readme](https://github.com/sriveros21/ghostPruebasAutomatizadas/blob/main/README.md)<br>
-* Comparativa herramientas: [Pros y contras herramientas Resemble.js y Backstop JS](https://github.com/sriveros21/ghostPruebasAutomatizadas/wiki/Pros-y-contras-de-Resemble.js-y-Backstop-JS)
-* Ejecución herramientas: [Herramientas semana 6](https://github.com/sriveros21/ghostPruebasAutomatizadas/wiki/Ejecuci%C3%B3n-herramientas-Semana-6)
-* Registro de incidentes: [Incidentes reportados por comparativa entre versiones de Ghost](https://github.com/sriveros21/ghostPruebasAutomatizadas/issues)
+* Funcionalidades trabajadas: <br>
+**Kraken**: Crear Post, Edit Post, Edit User, SignUp. <br>
+**Playwright**: Create Integration, Create Member, Create Tag, Delete Integration, Delete Tag, Edit Integration, Edit Tag.<br>
+* Reporte HTML: [Reporte HTML](https://github.com/sriveros21/ghostPruebasAutomatizadas/blob/main/backstop/backstop_data/html_report/index.html). Para abrir el archivo en un navegador, se debe clonar el repositorio de forma local y acceder mediante la ruta _"backstop/backstop_data/html_report/index.html"_.<br>
+* Registro de incidentes: [Incidentes reportados por comparativa entre versiones de Ghost](https://github.com/sriveros21/ghostPruebasAutomatizadas/issues)<br>
+* Comparativa herramientas: [Pros y contras herramientas Resemble.js y Backstop JS](https://github.com/sriveros21/ghostPruebasAutomatizadas/wiki/Pros-y-contras-de-Resemble.js-y-Backstop-JS)<br>
+* Video: [Video conclusiones semana 6](https://uniandes-my.sharepoint.com/:v:/g/personal/h_patarroyo_uniandes_edu_co/ESknygW2e_9Bg6ZWGS37UVwBzTZjWVgSub2VwTzWVAhLSQ?e=c4CXsb)<br>
+* Ejecución herramientas: [Herramientas semana 6](https://github.com/sriveros21/ghostPruebasAutomatizadas/wiki/Ejecuci%C3%B3n-herramientas-Semana-6)<br>
