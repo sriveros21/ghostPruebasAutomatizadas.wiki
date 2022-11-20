@@ -19,7 +19,6 @@ Las herramientas utilizadas para la ejecución de las pruebas fueron Kraken y Pl
 * Playwright utiliza navegadores de escritorio en lugar de dispositivos reales para emular dispositivos móviles.
 * Playwright es una herramienta nueva y en evolución aunque tiene un gran potencial aun hay otras herramientas mas famosas lo que hace que no haya mucha informacion en la web.
 
-
 # Pros y contras de Kraken 
 
 ## Pros
@@ -38,3 +37,13 @@ Las herramientas utilizadas para la ejecución de las pruebas fueron Kraken y Pl
 * La documentación disponible de la herramienta es limitada lo que dificulta el proceso de definición de escenarios y métodos mas estructurados y complejos. Igualmente, la comunidad que usa la herramienta es reducida por lo que no se puede acceder facilmente a foros, canales u otros recursos de intercambios de información que permitan solucionar rápidamente problemas presentados durante el uso de la herramienta o resolver preguntas referentes a la formulación de ciertos escenarios.
 * La instalación y ejecución de la herramienta requiere de JDK de java y Android Studio las cuales tienen un alto consumo de recursos lo que puede ser desfavorable para ciertos usuarios con recursos del sistema limitados.
 * Los resultados de las pruebas se crean en la carpeta de results con identificador único con el cual no es posible identificar la fecha y/o la hora en la que se ejecutaron las pruebas.
+
+# Pros y contras de Resemble.js 
+
+## Pros
+## Contras
+
+# Pros y contras de Backstop JS 
+
+## Pros
+## Contras
