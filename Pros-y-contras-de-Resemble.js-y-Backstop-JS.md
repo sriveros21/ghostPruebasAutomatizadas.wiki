@@ -11,6 +11,11 @@
 
 ## Contras
 
+* Realiza su operación con la necesidad de la atención humana, pues el hecho de verificar las diferencias encontradas en cada una de las imágenes no hacen parte de un proceso que pueda ser aprendido automatizadamente, por lo que el análisis debe ser validado por un humano.
+* Cualquier cambio en la imagen o en el código del análisis puede generar cambios en los resultados de la comparación.
+* Al comparar imágenes basadas en la configuración manual y específica de las mismas, gracias a la habilidad de uso por pixeles, se puede dar el escenario que el resultado quede movido, haciendo que la referencia final no sea acorde a un escenario real de las dos imágenes. 
+* Cambios pequeños en la dimensión, puede hacer que tenga como resultado una imagen distorsionada.
+
 # Pros y contras de Backstop JS 
 
 ## Pros
