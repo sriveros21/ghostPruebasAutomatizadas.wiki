@@ -7,6 +7,7 @@
 ### Instalación de dependencias
 
 BackstopJS: 
+
 ```npm install -g backstopjs```
 
 ### Estructura del proyecto
