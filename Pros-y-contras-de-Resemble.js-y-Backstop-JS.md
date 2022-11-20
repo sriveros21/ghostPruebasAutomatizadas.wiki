@@ -1,6 +1,14 @@
 # Pros y contras de Resemble.js 
 
 ## Pros
+
+* Es fácil de implementar, configurar y permite ser integrada con cualquier herramienta que funcione con JavaScript, permitiendo que sea flexible, manejable, adaptable y fácil de usar. También, ofrece soporte con Node.js, lo que hace que sea sencilla en el manejor de las dependencias para ciertos ambientes.
+* Al momento de usarse en exploradores, tiene funcionalidad de no implementar dependencias de node, aumentando su desempeño. 
+* Siendo su uso principal el comparar dos imágenes, puede adaptar las dimensiones de estas imágenes, permitiendo acomodar el análisis.
+* Tiene la posibilidad de controlar el area de comparación de las imágenes, logrando que sea mediante uso de pixeles. También permite ignorar áreas específicas de las imágenes.
+* Funciona gracias a una ejecución sencilla con pocos comandos en el proyecto, por línea de comandos.
+* Entrega resultados en forma porcentual, por lo que permite medir y sezgar el umbral de resultados de acuerdo a la estrategia de pruebas implementada.
+
 ## Contras
 
 # Pros y contras de Backstop JS 
