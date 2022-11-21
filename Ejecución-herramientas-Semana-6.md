@@ -53,3 +53,39 @@ Una vez termine la ejecución correr el siguiente comando para iniciar la compar
 Al terminar la ejecución del comando `backstop test` se abrirá el navegador mostrando el reporte de la ejecución de pruebas, también puede revisar el resultado  en la siguiente ruta:
 
 ```backstop_data > html_report > index.html```
+
+## Playwright
+
+### Ejecucion 
+
+Playwright Test: 
+
+```npx playwright test```
+
+HTML Report:
+
+```npx playwright show-report```
+
+Hay dos posibles opciones: 
+
+1. Instalar la libreria adaptada para Plalywright para BackstopJS: 
+
+```npm install -g backstop-playwright``
+
+2. Instalar BackstopJS directamente al proyecto y configurar su archivo json
+
+```npm install -g backstopjs```
+
+Como hemos seleccionado la segunda opcion el proceso es el mismo que hemos seguido para Kraken.
+
+El paso para su ejecucion es primero lanzar los scripts de playwright con el comando:
+
+```npx playwright test```
+
+En el codigo luego de cada step se ha capturado un screenshot con la sentencia:
+
+```await page.screenshot({ path: `${testInfo.title}001.png` });```
+
+Donde testInfo.title es el nombre del test creado y de esa forma generar screenshots unicos
+
+Luego estos screenshots se pasan a un folder de cada version especifica y con la ayuda de BackstopJS se ejecuta el script para que realice la comparacion de las dos carpetas
