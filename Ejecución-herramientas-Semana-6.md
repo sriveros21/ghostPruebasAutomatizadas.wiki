@@ -78,9 +78,11 @@ Hay dos posibles opciones:
 
 Como hemos seleccionado la segunda opcion el proceso es el mismo que hemos seguido para Kraken.
 
-El paso para su ejecucion es primero lanzar los scripts de playwright con el comando:
+El paso para su ejecucion es primero ubicarse sobre el folder especifico y lanzar los scripts de playwright con el comando:
 
-```npx playwright test```
+```npx playwright test ```
+
+Para los scripts con la version 3.42, debe moverse al folder: ```scripts342-tests``` y ejecutar el comando ```npx playwright test ```
 
 En el codigo luego de cada step se ha capturado un screenshot con la sentencia:
 
