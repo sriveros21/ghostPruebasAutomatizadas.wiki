@@ -70,7 +70,7 @@ Hay dos posibles opciones:
 
 1. Instalar la libreria adaptada para Plalywright para BackstopJS: 
 
-```npm install -g backstop-playwright``
+```npm install -g backstop-playwright```
 
 2. Instalar BackstopJS directamente al proyecto y configurar su archivo json
 
