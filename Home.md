@@ -10,3 +10,7 @@ Bienvenidos!
 * Comparativa herramientas: [Pros y contras herramientas Resemble.js y Backstop JS](https://github.com/sriveros21/ghostPruebasAutomatizadas/wiki/Pros-y-contras-de-Resemble.js-y-Backstop-JS)<br>
 * Video: [Video conclusiones semana 6](https://uniandes-my.sharepoint.com/:v:/g/personal/h_patarroyo_uniandes_edu_co/ESknygW2e_9Bg6ZWGS37UVwBzTZjWVgSub2VwTzWVAhLSQ?e=c4CXsb)<br>
 * Ejecución herramientas: [Herramientas semana 6](https://github.com/sriveros21/ghostPruebasAutomatizadas/wiki/Ejecuci%C3%B3n-herramientas-Semana-6)<br>
+
+## Contenido entrega Semana 7
+* [Descripción de las estrategias usadas y su integración con escenarios de pruebas](https://github.com/sriveros21/ghostPruebasAutomatizadas/wiki/Descripci%C3%B3n-estrategias-usadas).
+* [Instrucciones para ejecución de los escenarios de pruebas con estrategias de pruebas](https://github.com/sriveros21/ghostPruebasAutomatizadas/wiki/Instrucciones-para-ejecuci%C3%B3n).
