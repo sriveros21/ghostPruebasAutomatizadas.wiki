@@ -1,3 +1,5 @@
+## Instrucciones para ejecución de pruebas en Playwright
+
 Para ejecutar las pruebas realizadas en Playwright de la forma correcta, basta con ejecutar los siguientes pasos:
 
 1. Clonar el repositorio en una carpeta local del computador.
@@ -5,7 +7,7 @@ Para ejecutar las pruebas realizadas en Playwright de la forma correcta, basta c
 1. Dar clic en la columna de íconos del lado izquierdo, en un ícono con forma de "probeta de laboratorio", ahí se encuentran los escenarios de prueba precargados.
 1. Levantar la instancia de Ghost de forma local, para esto, se debe ir a la carpeta donde se tiene instalado Ghost y ejecutar el comando "ghost start". La instancia estará en "http://localhost:2368/ghost/".
 1. Una vez esté arriba la instancia de Ghost, y si las credenciales de Ghost local son diferentes, se deben cambiar en el archivo de cada prueba para que esta pase, de lo contrario fallará por credenciales.
-1. Seguir la ruta playwright > playwright-tests > {nombreTest}.spec.ts. Se puede ver un símbolo de "play" en el nombre, dar clic en este botón. La prueba comenzará a ejecutarse. Importante: Las pruebas que fueron adaptadas para usar las 3 estrategias de pruebas son Tags, Pages, Posts y Sign in. Las otras pruebas no aplican para esta entrega.
+1. Seguir la ruta playwright > playwright-tests > {nombreTest}.spec.ts. Se puede ver un símbolo de "play" en el nombre, dar clic en este botón. La prueba comenzará a ejecutarse. _**Importante:**_ Las pruebas que fueron adaptadas para usar las 3 estrategias de pruebas son Tags, Pages, Posts y Sign in. Las otras pruebas no aplican para esta entrega.
 1. Si se da clic en las flechas para desplegar información hacia abajo, se pueden ver los nombres de los métodos de las pruebas que están dentro de cada prueba.
 1. Al terminar la ejecución, la prueba muestra un indicador de exitoso en color verde.
 1. Si se quiere que la prueba se ejecute headless o non-headless, hay una casilla de verificación en la parte de abajo del árbol del proyecto, bajo el nombre "PLAYWRIGHT". Dependiendo el estado de esta casilla se ejecuta la prueba con o sin UI de Chrome.
