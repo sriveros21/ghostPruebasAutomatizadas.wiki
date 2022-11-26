@@ -16,7 +16,7 @@ Para ejecutar las pruebas realizadas en Playwright de la forma correcta, basta c
 
 ### Guía de ejecución
 
-⚠️  Esta guía de ejecución se debe realizar solo si ya se ejecutaron los pasos aquí descritos https://github.com/sriveros21/ghostPruebasAutomatizadas/wiki/Descripci%C3%B3n-estrategias-usadas#descripci%C3%B3n-estrategias-usadas-para-pruebas-con-kraken
+⚠️  Esta guía de ejecución se debe realizar solo si ya se ejecutaron los pasos descritos [aquí](https://github.com/sriveros21/ghostPruebasAutomatizadas/wiki/Descripci%C3%B3n-estrategias-usadas#descripci%C3%B3n-estrategias-usadas-para-pruebas-con-kraken)
 
 1. Se debe levantar la instancia de Ghost de forma local, para esto, se debe ir a la carpeta donde se tiene instalado Ghost y ejecutar el comando "ghost start". La instancia estará en "http://localhost:2368/ghost/".
 2. Se debe tener presente que la instancia de Ghost debe estar arriba. Si las credenciales de Ghost local son diferentes, se deben cambiar en el archivo ``krakenDatapool > properties.json``, de lo contrario fallará por credenciales.
