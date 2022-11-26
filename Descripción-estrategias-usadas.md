@@ -25,7 +25,7 @@ Para la generación del pool de datos a-priori se usó la aplicación Mockaroo. 
 
 ![imagen](https://user-images.githubusercontent.com/111393614/204068182-ef086e56-8c24-4fb6-813c-bb061a2111af.png)
 
-Para cada una de las pruebas realizadas se generó un archivo con formato ``json`` que contiene la información generada, cada archivo guarda relación con el modelo de datos de la aplicación Ghost. El listado de archivos generados se encuentra en la ruta ``kraken > krakenDatapool`` y son los siguientes:
+Para cada una de las pruebas realizadas se generó un archivo con formato ``json`` que contiene la información generada, cada archivo guarda relación con el modelo de datos de la aplicación Ghost. El listado de archivos generados se encuentra en la ruta ``krakenDatapool`` y son los siguientes:
 
 ```
 INTEGRATION_MOCK_DATA.json
@@ -44,7 +44,7 @@ La instrucción para generar los archivos de prueba es la siguiente ``node index
 
 Cada feature se genera en la siguiente ruta:
 
-``kraken > krakenDatapool > features > apriori-{funcionalidad}.feature``
+``krakenDatapool > features > apriori-{funcionalidad}.feature``
 
 ### Pool de datos pseudo aleatorios:
 Para la generación de datos pseudo aleatorios se usó la librería Faker, esta librería genera datos de varias categorias (pueden ser consultadas en la página de la librería, [aquí](https://fakerjs.dev/api/)) para ser usados en pruebas. Su instalación se realiza mediante el comando ``npm install @faker-js/faker`` y es necesaria para la generación de los datos.
@@ -59,7 +59,7 @@ La instrucción para generar los archivos de prueba es la siguiente ``node index
 
 Cada feature se genera en la siguiente ruta:
 
-``kraken > krakenDatapool > features > pseudo-{funcionalidad}.feature``
+``krakenDatapool > features > pseudo-{funcionalidad}.feature``
 
 ### Pool de datos aleatorios:
 Para la generación de datos aleatorios, al igual que los pseudo aleatorios, se utilizó la librería Faker pero en este caso la librería se encuentra en la herramienta Kraken.
@@ -77,4 +77,4 @@ Se puede encontrar más información al respecto en la página de kraken, [aquí
 
 Cada feature se encuentra en la siguiente ruta:
 
-``kraken > krakenDatapool > features > Aleatorio-{funcionalidad}.feature``
+``krakenDatapool > features > Aleatorio-{funcionalidad}.feature``
