@@ -73,3 +73,8 @@ También fue necesario ajustar algunos steps para que recibiera este parámetro 
 <img width="939" alt="imagen" src="https://user-images.githubusercontent.com/111393614/204068832-0c7d9611-5884-42b3-8c3e-0fb43558e185.png">
 
 Se puede encontrar más información al respecto en la página de kraken, [aquí](https://github.com/TheSoftwareDesignLab/Kraken#use-fake-strings-in-tests), así como los tipos de datos que genera.
+
+
+Cada feature se encuentra en la siguiente ruta:
+
+``kraken > krakenDatapool > features > Aleatorio-{funcionalidad}.feature``
