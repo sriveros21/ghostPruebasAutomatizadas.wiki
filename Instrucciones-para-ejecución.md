@@ -25,9 +25,14 @@ Para ejecutar las pruebas realizadas en Playwright de la forma correcta, basta c
 4. validar que las variables de entorno están configuradas corriendo el siguiente comando
 `` ./node_modules/kraken-node/bin/kraken-node doctor ``
 5. Si alguno de los resultados del comando anterior aparece como ``[Not Installed]`` se debe descargar Android Studio y setear las variables de entorno
+
 `` export ANDROID_HOME=/Users/<usuario>/Library/Android/sdk`` 
+
 `` export JAVA_HOME=/Applications/Android\ Studio.app/Contents/jre/Contents/Home/bin/ ``
+
 `` export PATH=$PATH:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools ``
+
 6. Desde la carpeta raiz ejecutar el siguiente comando, se abrirá una ventana de Chrome y las pruebas empezarán a correr.
+
 `` ./node_modules/kraken-node/bin/kraken-node run ``
 
