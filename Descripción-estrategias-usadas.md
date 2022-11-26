@@ -18,3 +18,31 @@ Ahora bien, para la estrategia de pruebas de escenario aleatorio, se usa la herr
 Para ejecutar pruebas con la estrategia de full aleatorio, consisten en inicialmente generar un nombre aleatorio que es usado para el dato principal de la funcionalidad y los siguientes datos aleatorios son generados dentro del mismo script de pruebas, por lo que cada dato es generado y utilizado en el mismo instante de la posición de la prueba.
 
 Como _**conclusión**_, se puede afirmar que cada una de las tres estrategias de pruebas son igual de valiosas, con la diferencia de que al usar datos fijos se tiene más seguridad de no presentar fallas por los datos, ya que si en la generación de datos aleatoria se carga un valor que puede incurrir en un valor reservado por la aplicación, puede ocasionar un error. El hecho de realizar las pruebas de las funcionalidades con cada estrategia brinda la posibilidad de conocer sus beneficios y conocer su valor agregado a cada escenario de prueba.
+
+## Descripción estrategias usadas para pruebas con Kraken
+### Pool de datos a-priori:
+Para la generación del pool de datos a-priori se usó la aplicación Mockaroo. Mockaroo es una aplicación que nos permite generar datos aleatorios con base en tipos de datos y características provistas en su interfaz web.
+
+![imagen](https://user-images.githubusercontent.com/111393614/204068182-ef086e56-8c24-4fb6-813c-bb061a2111af.png)
+
+
+Para cada una de las pruebas realizadas se generó un archivo con formato ``json´´ que contiene la información generada, cada archivo guarda relación con el modelo de datos de la aplicación Ghost. El listado de archivos generados se encuentra en la ruta ``kraken > krakenDatapool`` y son los siguientes:
+
+```
+INTEGRATION_MOCK_DATA.json
+Members_CorrectFormat_DATA.json
+Members_FronteraSup_Nota_DATA.json
+Members_IncorrectNameFormat_DATA.json
+Members_Naughty_DATA.json
+POST_SCHEDULED_MOCK_DATA.json
+User_CorrectFormat_DATA.json
+User_FronteraSup.json
+User_IncorrectFormat_DATA.json
+```
+Para la generación de los casos de prueba se creó un script [index_apriori.js](https://github.com/sriveros21/ghostPruebasAutomatizadas/blob/main/krakenDatapool/index_apriori.js) en el cual se encuentra la lógica para extraer los datos de los archivos ``json`` y usar los datos en los feature generados. 
+
+La instrucción para generar los archivos de prueba es la siguiente ``node index_apriori.js``, esta instrucción es necesaria antes de ejecutar las pruebas.
+
+Cada feature se genera en la siguiente ruta:
+
+``kraken > krakenDatapool > features > apriori-{funcionalidad}.feature``
