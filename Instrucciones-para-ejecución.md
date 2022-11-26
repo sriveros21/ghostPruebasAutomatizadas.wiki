@@ -11,3 +11,14 @@ Para ejecutar las pruebas realizadas en Playwright de la forma correcta, basta c
 1. Si se da clic en las flechas para desplegar información hacia abajo, se pueden ver los nombres de los métodos de las pruebas que están dentro de cada prueba.
 1. Al terminar la ejecución, la prueba muestra un indicador de exitoso en color verde.
 1. Si se quiere que la prueba se ejecute headless o non-headless, hay una casilla de verificación en la parte de abajo del árbol del proyecto, bajo el nombre "PLAYWRIGHT". Dependiendo el estado de esta casilla se ejecuta la prueba con o sin UI de Chrome.
+
+## Instrucciones para ejecución de pruebas en Kraken
+
+Guía de ejecución
+    1. Se debe levantar la instancia de Ghost de forma local, para esto, se debe ir a la carpeta donde se tiene instalado Ghost y ejecutar el comando "ghost start". La instancia estará en "http://localhost:2368/ghost/".
+1.     Se debe tener presente que la instancia de Ghost debe estar arriba. Si las credenciales de Ghost local son diferentes, se deben cambiar en el archivo kraken > properties.json, de lo contrario fallará por credenciales.
+1.     En la carpeta raíz de kraken, ejecutar el siguiente comando para instalar las dependencias npm install
+1.     validar que las variables de entorno están configuradas corriendo el siguiente comando ./node_modules/kraken-node/bin/kraken-node doctor
+1.     Si alguno de los resultados del comando anterior aparece como [Not Installed] se debe descargar Android Studio y setear las variables de entorno export ANDROID_HOME=/Users/<usuario>/Library/Android/sdk export JAVA_HOME=/Applications/Android\ Studio.app/Contents/jre/Contents/Home/bin/ export PATH=$PATH:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools
+1.     Desde la carpeta raiz ejecutar el siguiente comando, se abrirá una ventana de Chrome y las pruebas empezarán a correr. ./node_modules/kraken-node/bin/kraken-node run
+
