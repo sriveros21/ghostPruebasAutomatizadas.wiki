@@ -21,4 +21,5 @@ Bienvenidos!
 * [Ejecucion pruebas de reconocimiento](Ejecucion-pruebas-de-reconocimiento)
 * [Listado de incidentes](Listado-de-incidentes)
 * [Inventario de pruebas exploratorias](https://github.com/sriveros21/ghostPruebasAutomatizadas/blob/5a6fbe332972b3ff01df58ef8a6f08f8c02f2fdb/Inventario%20Pruebas%20Exploratorias%20Consolidado.xlsx)
+* Link Jira https://ghost-pruebas-automatizadas.atlassian.net/jira/software/projects/PAG/boards/1 Credenciales: h.patarroyo@uniandes.edu.co password: MISO4103_grupo01
 * [Retrospectiva](Retrospectiva)
