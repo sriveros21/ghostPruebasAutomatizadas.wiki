@@ -19,3 +19,4 @@ Bienvenidos!
 ## Contenido entrega Semana 8
 * [Retrospectiva](Retrospectiva)
 * [Listado de incidentes](Listado-de-incidentes)
+* [Inventario de pruebas exploratorias](Inventario-pruebas-exploratorias)
