@@ -15,3 +15,6 @@ Bienvenidos!
 * [Descripción de las estrategias usadas y su integración con escenarios de pruebas](https://github.com/sriveros21/ghostPruebasAutomatizadas/wiki/Descripci%C3%B3n-estrategias-usadas).
 * [Instrucciones para ejecución de los escenarios de pruebas con estrategias de pruebas](https://github.com/sriveros21/ghostPruebasAutomatizadas/wiki/Instrucciones-para-ejecuci%C3%B3n).
 * [Excel con listado de funcionalidades y estrategia utilizada para la generación de datos](https://github.com/sriveros21/ghostPruebasAutomatizadas/blob/main/funcionalidades_datapool.xlsx)
+
+## Contenido entrega Semana 8
+* [Retrospectiva](Retrospectiva).
