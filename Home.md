@@ -17,6 +17,7 @@ Bienvenidos!
 * [Excel con listado de funcionalidades y estrategia utilizada para la generación de datos](https://github.com/sriveros21/ghostPruebasAutomatizadas/blob/main/funcionalidades_datapool.xlsx).
 
 ## Contenido entrega Semana 8
+* [Estrategia de pruebas](Estrategia-de-pruebas)
 * [Retrospectiva](Retrospectiva)
 * [Listado de incidentes](Listado-de-incidentes)
 * [Inventario de pruebas exploratorias](Inventario-pruebas-exploratorias)
