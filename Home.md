@@ -18,6 +18,7 @@ Bienvenidos!
 
 ## Contenido entrega Semana 8
 * [Estrategia de pruebas](Estrategia-de-pruebas)
-* [Retrospectiva](Retrospectiva)
+* [Ejecucion pruebas de reconocimiento](Ejecucion-pruebas-de-reconocimiento)
 * [Listado de incidentes](Listado-de-incidentes)
 * [Inventario de pruebas exploratorias](Inventario-pruebas-exploratorias)
+* [Retrospectiva](Retrospectiva)
