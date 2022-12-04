@@ -20,5 +20,5 @@ Bienvenidos!
 * [Estrategia de pruebas](Estrategia-de-pruebas)
 * [Ejecucion pruebas de reconocimiento](Ejecucion-pruebas-de-reconocimiento)
 * [Listado de incidentes](Listado-de-incidentes)
-* [Inventario de pruebas exploratorias](https://github.com/sriveros21/ghostPruebasAutomatizadas/blob/ed94bd158b64ac5ce0a842e8e9776e8b63385d97/Inventario%20PE%20Final.xlsx)
+* [Inventario de pruebas exploratorias](https://github.com/sriveros21/ghostPruebasAutomatizadas/blob/5a6fbe332972b3ff01df58ef8a6f08f8c02f2fdb/Inventario%20Pruebas%20Exploratorias%20Consolidado.xlsx)
 * [Retrospectiva](Retrospectiva)
