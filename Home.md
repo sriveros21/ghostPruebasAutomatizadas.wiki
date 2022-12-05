@@ -23,3 +23,4 @@ Bienvenidos!
 * [Inventario de pruebas exploratorias](https://github.com/sriveros21/ghostPruebasAutomatizadas/blob/5a6fbe332972b3ff01df58ef8a6f08f8c02f2fdb/Inventario%20Pruebas%20Exploratorias%20Consolidado.xlsx)
 * Link Jira https://ghost-pruebas-automatizadas.atlassian.net/jira/software/projects/PAG/boards/1 Credenciales: h.patarroyo@uniandes.edu.co password: MISO4103_grupo01
 * [Retrospectiva](Retrospectiva)
+* [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/h_patarroyo_uniandes_edu_co/EalTwFHfeGtBh-jl1yW69ZEBe-AD3QK3Jjkx9iF4x5p27g?e=8hPCwI)
